@@ -1,5 +1,5 @@
 Short | Argument | Input (example) | Explanation
----|---|---|---
+:---- | :---: | :---: | :---
 -cfg | --config | Location of cfg (default.cfg) | Location of custom configuration file
 -dry | --dryrun | N/A | Make pretend orders
 -clrrenew | --clearautorenew | N/A | Stops all autorenew orders
