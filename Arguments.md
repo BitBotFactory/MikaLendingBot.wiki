@@ -18,4 +18,4 @@ Short | Argument | Input (example) | Explanation
 -json | --jsonfile | Location of json (www/botlog.json) | Location of .json file to save log to
 -jsonsize | --jsonlogsize | Amount of lines (200) | How many lines to keep saved to the json log file
 -server | -startwebserver | N/A | If enabled, starts a webserver for the /www/ folder on 127.0.0.1:8000/lendingbot.html
--coincfg | --coinconfig | COIN:mindailyrate:maxactiveamount,COIN2:minrate2:maxactive2,... (BTC:.01:1,CLAM:.001:1) | Custom config per coin, useful when closing positions etc.
+-coincfg | --coinconfig | COIN:mindailyrate:maxactiveamount,... (BTC:.01:1,CLAM:.001:1) | Custom config per coin, useful when closing positions etc.
