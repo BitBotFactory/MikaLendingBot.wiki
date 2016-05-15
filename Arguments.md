@@ -4,7 +4,7 @@ Short | Argument | Input (example) | Explanation
 -dry | --dryrun | N/A | Make pretend orders
 -clrrenew | --clearautorenew | N/A | Stops all autorenew orders
 -setrenew | --setautorenew | N/A | Sets all orders to autorenew
--key | --apikey | API key (XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX) | Account API key, should be unique to this script.
+-key | --apikey | API key (4 groups of 8 chars) | Account API key, should be unique to this script.
 -secret | --apisecret | API secret (128 random characters) | Account API secret, should be unique to this script.
 -sleepactive | --sleeptimeactive | Seconds (60) | Time to pause between active iterations
 -sleepinactive | --sleeptimeinactive | Seconds (300) | Time to pause between inactive iterations
