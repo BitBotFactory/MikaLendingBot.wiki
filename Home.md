@@ -1,1 +1,1 @@
-Welcome to the poloniexlendingbot wiki!
+# Please visit **[the docs](http://poloniexlendingbot.readthedocs.io/en/latest/?)** for up-to-date documentation on Poloniexlendingbot.
